@@ -1,0 +1,29 @@
+{
+  "name": "demoblaze-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas E2E automatizadas para DemoBlaze usando Cypress",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:spec": "cypress run --spec"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "automation",
+    "demoblaze"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "cypress": "^15.16.0",
+    "typescript": "^6.0.3"
+  }
+}

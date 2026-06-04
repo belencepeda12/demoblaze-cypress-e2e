@@ -1,0 +1,31 @@
+feat: Implementar pruebas E2E automatizadas para DemoBlaze
+
+- Automatización completa del flujo de compra
+- Agregar dos productos al carrito (Samsung Galaxy S6 y Sony Vaio i5)
+- Visualizar y validar el contenido del carrito
+- Completar formulario de compra con datos válidos
+- Confirmar compra exitosamente
+
+Arquitectura:
+- Implementado Page Object Model (POM) para mantenibilidad
+- TypeScript para type safety
+- Comandos personalizados de Cypress
+- Estructura modular y escalable
+
+Archivos incluidos:
+- cypress/e2e/flujo-compra.cy.ts: Prueba principal
+- cypress/pages/: Page Objects para cada página
+- cypress/support/: Configuración y comandos personalizados
+- README.txt: Documentación completa en español
+- CONCLUSIONES.txt: Análisis técnico y mejores prácticas
+- INICIO-RAPIDO.txt: Guía de inicio rápido
+
+Características:
+✓ Flujo completo de compra automatizado
+✓ Validación de elementos del carrito
+✓ Manejo de alertas JavaScript
+✓ Logs descriptivos con emojis
+✓ Videos y screenshots automáticos
+✓ Pruebas adicionales de validación
+
+Framework: Cypress 15.x + TypeScript 5.x
